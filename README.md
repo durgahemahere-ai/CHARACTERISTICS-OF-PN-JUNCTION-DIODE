@@ -44,3 +44,5 @@ Model Graph:
 
 
 Result:
+Study of semiconductor diode characteristics under forward and reverse bias
+condition
